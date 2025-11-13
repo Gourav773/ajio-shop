@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ajio-shop/static/css/main.39046cd2.css",
+    "main.js": "/ajio-shop/static/js/main.e3e664f6.js",
+    "index.html": "/ajio-shop/index.html",
+    "main.39046cd2.css.map": "/ajio-shop/static/css/main.39046cd2.css.map",
+    "main.e3e664f6.js.map": "/ajio-shop/static/js/main.e3e664f6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.39046cd2.css",
+    "static/js/main.e3e664f6.js"
+  ]
+}
