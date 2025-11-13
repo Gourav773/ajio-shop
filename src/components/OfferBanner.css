@@ -1,0 +1,15 @@
+.offer {
+  background: linear-gradient(to right, #111, #444);
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.offer-content h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.offer-content p {
+  margin-bottom: 20px;
+}
